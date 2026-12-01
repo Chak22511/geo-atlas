@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - ГеоАтлас PRO</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <style>
+        body { display: flex; align-items: center; justify-content: center; min-height: 100vh; background: #0f172a; margin: 0; }
+        .login-card { width: 100%; max-width: 400px; padding: 30px; background: #1e293b; border-radius: 16px; border: 1px solid #334155; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .login-card h2 { text-align: center; color: #fff; margin-bottom: 25px; }
+        input { width: 100%; padding: 12px; margin-bottom: 15px; background: #0f172a; border: 1px solid #334155; border-radius: 8px; color: #fff; box-sizing: border-box; font-size: 16px; }
+        .radio-group { display: flex; gap: 15px; margin-bottom: 15px; color: #cbd5e1; }
+        .btn { width: 100%; padding: 14px; background: #a855f7; color: #fff; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.2s; }
+        .btn:hover { background: #d946ef; }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h2>🌍 ГеоАтлас PRO</h2>
+        <form method="POST" action="/login">
+            <input type="text" name="name" placeholder="Имя" required>
+            <input type="password" name="password" placeholder="Пароль" required>
+           
+            <div class="radio-group">
+                <label><input type="radio" name="role" value="student" checked style="width:auto; margin-right:5px;"> Ученик</label>
+                <label><input type="radio" name="role" value="teacher" style="width:auto; margin-right:5px;"> Учитель</label>
+            </div>
+           
+            <input type="text" name="class_code" placeholder="Код класса (если ученик)">
+            <button type="submit" class="btn">Войти</button>
+        </form>
+    </div>
+</body>
+</html>

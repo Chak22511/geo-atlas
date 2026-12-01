@@ -1,0 +1,19 @@
+
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <div class="topbar">
+        <h2>Привет, {{ name }}!</h2>
+        <a href="/logout" class="btn danger small">Выйти</a>
+    </div>
+    <div class="menu-grid">
+        <a href="/reference" class="menu-item">
+            <span class="icon">📚</span><span class="title">Справочник</span>
+        </a>
+        <a href="/profile" class="menu-item">
+            <span class="icon">👤</span><span class="title">Профиль</span>
+        </a>
+        <!-- Сюда можно добавить ссылки на тесты -->
+    </div>
+</div>
+{% endblock %}
